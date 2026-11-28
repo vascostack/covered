@@ -26,10 +26,10 @@ What happens next is the same in almost every small business:
 
 | What goes wrong | Why it hurts |
 |---|---|
-| 📱 **The owner scrambles in a group chat.** They message people one by one and wait. | The gap is filled in hours, not minutes, often at the last moment. |
-| ⚖️ **The same people get asked every time.** Whoever answers fastest becomes the default replacement. | Quiet overload, resentment, and burnout for the most reliable staff. |
-| ⏱️ **Nobody checks the work rules.** Weekly hours, rest between shifts, and overtime are tracked in the owner's head. | Employees end up on back-to-back shifts, and the owner takes on risk without noticing. |
-| ❓ **No one can explain why.** "Why do I always get the night shift?" has no real answer. | Employees feel the schedule is unfair, and trust drops. |
+| **The owner scrambles in a group chat.** They message people one by one and wait. | The gap is filled in hours, not minutes, often at the last moment. |
+| **The same people get asked every time.** Whoever answers fastest becomes the default replacement. | Quiet overload, resentment, and burnout for the most reliable staff. |
+| **Nobody checks the work rules.** Weekly hours, rest between shifts, and overtime are tracked in the owner's head. | Employees end up on back-to-back shifts, and the owner takes on risk without noticing. |
+| **No one can explain why.** "Why do I always get the night shift?" has no real answer. | Employees feel the schedule is unfair, and trust drops. |
 
 Existing HR and scheduling tools are built for larger companies. Small owners don't have the time to learn them, so the group chat stays.
 
@@ -63,24 +63,24 @@ Andi:             Sure!
 
 Covered → Owner:  Proposed swap: Andi replaces Budi on Wed evening.
                   Rules checked: max weekly hours, minimum rest between shifts.
-                  [ ✅ Approve ]  [ ❌ Reject ]
+                  [ Approve ]  [ Reject ]
 ```
 
 ## 🧠 How it works
 
 | | Stage | What Covered does |
 |---|---|---|
-| 🧩 | **Reason** | Understands free-text messages and computes valid replacements with a constraint solver. |
-| 🔌 | **Connect** | Talks to employees and the owner through chat, and keeps every step in a database. |
-| ⚡ | **Act** | Offers the shift, handles declines and timeouts, and asks the owner for approval. |
-| ✅ | **Prove** | Logs and explains every decision, and measures rule violations in a benchmark. |
+| **Reason** | Understands free-text messages and computes valid replacements with a constraint solver. |
+| **Connect** | Talks to employees and the owner through chat, and keeps every step in a database. |
+| **Act** | Offers the shift, handles declines and timeouts, and asks the owner for approval. |
+| **Prove** | Logs and explains every decision, and measures rule violations in a benchmark. |
 
 ### Design principles
 
-- 🛡️ **The LLM never decides the schedule.** Gemini only understands messages and writes replies. The solver makes every scheduling decision.
-- 📋 **Rules are explicit configuration, not model opinion.** The agent names which rule it applied. Covered is not legal advice.
-- 🧑‍⚖️ **Human in the loop.** The owner has the final say.
-- 🔍 **Explainable by default.** Every decision is recorded in an audit log.
+- **The LLM never decides the schedule.** Gemini only understands messages and writes replies. The solver makes every scheduling decision.
+- **Rules are explicit configuration, not model opinion.** The agent names which rule it applied. Covered is not legal advice.
+- **Human in the loop.** The owner has the final say.
+- **Explainable by default.** Every decision is recorded in an audit log.
 
 ## 📊 Proof, not promises
 
@@ -88,12 +88,12 @@ We run the same disruption scenarios in two modes and count schedules that break
 
 | Mode | Scenarios | Rule violations |
 |---|---|---|
-| 🤖 LLM only | TBD | TBD |
-| 🛡️ LLM + solver (Covered) | TBD | TBD |
+| LLM only | TBD | TBD |
+| LLM + solver (Covered) | TBD | TBD |
 
 > Results are filled in after the benchmark run during the build.
 
-## 🧰 Tech stack
+## Tech stack
 
 ![Gemini](https://img.shields.io/badge/Gemini-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OR-Tools](https://img.shields.io/badge/OR--Tools_CP--SAT-4285F4?style=for-the-badge&logo=google&logoColor=white)
