@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/bg.jpeg" alt="Covered: Shifts covered. Fairly." width="100%">
+<img src="bg.jpeg" alt="Covered: Shifts covered. Fairly." width="100%">
 
 <br>
 
